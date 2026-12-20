@@ -5,7 +5,7 @@
 - Finishing my Bachelor's at the Faculty of Information Technologies, Mostar
 - Full-Stack Developer in the Codecta Academy – AI-native full-stack engineer track
 - Working with LLMs, RAG and the Model Context Protocol (MCP)
-- 1st place FIT Coding Challenge · 2nd place SenSus Hackathon 2025 · Microsoft Imagine Cup
+- 1st place FIT Coding Challenge · 2nd place SenSus Hackathon 2025 · Microsoft Imagine Cup Participant
 
 ### Tech stack
 
