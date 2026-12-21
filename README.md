@@ -33,7 +33,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Thera**](https://github.com/haruunn00/thera) | AI mental health platform – 2nd place SenSus Hackathon 2025 | Next.js, MongoDB, LLM |
+| [**Thera**](https://github.com/haruunn00/thera) | AI mental health platform – 2nd place MindTech SenSus Hackathon 2025 | Next.js, MongoDB, LLM |
 | [**SpineWise**](https://github.com/haruunn00/fitcc24-spinewise) | Smart posture chair with ML – 1st place FIT Coding Challenge | ASP.NET Core, ML.NET, Angular |
 | [**MCP Task Manager**](https://github.com/haruunn00/mcp-task-manager) | Task manager built on the Model Context Protocol | Python, MCP, SQLite |
 | [**Smart Plant IoT**](https://github.com/haruunn00/smart-plant) | ESP32 plant monitoring with AI recommendations | FastAPI, React, TimescaleDB, MQTT |
